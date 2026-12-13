@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nachweisreaktionen</title>
-<meta name="claude:search" content="Experimentiervorlage für den Chemieunterricht der Oberstufe zu Nachweisreaktionen: Chlorid-Nachweis mit Silbernitrat (Salzsäure oder Essigsäure), Knallgasprobe mit Wasserstoff aus Magnesium und Salzsäure sowie Kalkwasserprobe für Kohlenstoffdioxid in Spritzentechnik. Gruppen stellen Hypothesen auf, testen Gase mit Kalkwasser- und Knallgasprobe, tragen Beobachtungen ein und bearbeiten Auswertungsaufgaben mit aufklappbaren Tipps. Schlichtes Arbeitsblatt-Layout mit Abschlusstabelle.">
+<meta name="claude:search" content="Experimentiervorlage für den Chemieunterricht der Oberstufe zu Nachweisreaktionen: Chlorid-Nachweis mit Silbernitrat (Salzsäure oder Essigsäure), Knallgasprobe mit Wasserstoff aus Magnesium und Salzsäure sowie Kalkwasserprobe für Kohlenstoffdioxid in Spritzentechnik. Gruppen stellen Hypothesen auf, testen Luft und Kohlenstoffdioxid mit der Kalkwasserprobe sowie Wasserstoff mit der Knallgasprobe, tragen Beobachtungen ein und bearbeiten Auswertungsaufgaben mit aufklappbaren Tipps. Schlichtes Arbeitsblatt-Layout mit Abschlusstabelle.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15181b);--ink:light-dark(#111,#e9e9e6);--mut:light-dark(#555,#a8acb0);--line:light-dark(#cfcfcf,#3a3f44);--acc:light-dark(#1f5fa8,#7fb2ee);--fld:light-dark(#fafafa,#1d2125)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -73,9 +73,11 @@ ol,ul{padding-left:22px;margin:6px 0}li{margin:3px 0}
 <p>Silbernitrat-Lösung enthält Silber-Ionen (Ag<sup>+</sup>) und Nitrat-Ionen (NO<sub>3</sub><sup>−</sup>). Silber-Ionen bilden mit Chlorid-Ionen (Cl<sup>−</sup>) das schwer lösliche Salz Silberchlorid (AgCl). Es fällt als weißer Niederschlag aus:</p>
 <p style="font-size:18px">Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq) → AgCl(s)</p>
 </div>
-<div class="row"><svg class="ico"><use href="#hirn"/></svg><p>1a) Stellen Sie eine begründete Hypothese auf: In welcher Lösung entsteht mit Silbernitrat ein Niederschlag – in Salzsäure, in Essig oder in beiden?</p></div>
-<details><summary>Tipp</summary><p>Formuliert für beide Säuren die Protolysegleichung mit Wasser. Welche Ionen liegen jeweils in der Lösung vor?</p></details>
-<textarea data-k="1a"></textarea>
+<div class="row"><svg class="ico"><use href="#hirn"/></svg><p>1a) Hypothese: In welcher Lösung entsteht mit Silbernitrat ein Niederschlag? Kreuzen Sie an.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:4px 28px;margin:6px 0 10px">
+<label style="display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer"><input type="checkbox" data-k="1a_hcl" style="width:22px;height:22px">in Salzsäure</label>
+<label style="display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer"><input type="checkbox" data-k="1a_essig" style="width:22px;height:22px">in Essig</label>
+</div>
 <h3>Durchführung</h3>
 <ol>
 <li>In ein Reagenzglas ca. 2 mL Salzsäure, in ein zweites ca. 2 mL Essig füllen. Merkt euch, welches welches ist.</li>
@@ -84,44 +86,46 @@ ol,ul{padding-left:22px;margin:6px 0}li{margin:3px 0}
 </ol>
 <h3>Beobachtung</h3>
 <table class="stack"><thead><tr><th>Probe</th><th>Beobachtung</th></tr></thead><tbody id="b1"></tbody></table>
-<h3>Auswertung</h3>
-<p>1b) Überprüfen Sie Ihre Hypothese. Erklären Sie, warum Essig keinen Niederschlag bildet, obwohl Essigsäure ebenfalls eine Säure ist.</p>
-<details><summary>Tipp</summary><p>Welches Teilchen wird mit Silbernitrat nachgewiesen – H<sub>3</sub>O<sup>+</sup> oder Cl<sup>−</sup>?</p></details>
-<textarea data-k="1b"></textarea>
 
-<h2>Versuch 2: Nachweis von Kohlenstoffdioxid</h2>
-<p>Ihr testet zwei Gase mit der Kalkwasserprobe: Wasserstoff und Kohlenstoffdioxid.</p>
-<div class="info"><p><b>Info:</b> Magnesium reagiert mit den Oxonium-Ionen der Salzsäure zu Magnesium-Ionen, Wasserstoff (H<sub>2</sub>) und Wasser.</p>
-<p>Kalkwasser ist eine Lösung von Calciumhydroxid. Sie enthält Calcium-Ionen (Ca<sup>2+</sup>) und Hydroxid-Ionen (OH<sup>−</sup>). Kohlenstoffdioxid reagiert damit zu schwer löslichem Calciumcarbonat (CaCO<sub>3</sub>, Kalk) und Wasser. Das Kalkwasser wird dadurch weiß trüb.</p></div>
-
-<h3>Vorbereitung: Gase bereitstellen</h3>
-<ol>
-<li><b>Spritze 1 (Wasserstoff):</b> Den Kolben herausziehen, ca. 2 cm Magnesiumband hineingeben, Kolben wieder einsetzen und die Luft vollständig herausdrücken. Dreiwegehahn anschließen, ca. 3 mL Salzsäure aufziehen und den Hahn schließen. Spritze mit der Spitze nach oben halten und warten, bis keine Gasbläschen mehr entstehen.</li>
-<li><b>Spritze 2 (Kohlenstoffdioxid):</b> Vorne über den Dreiwegehahn mit 20 mL Kohlenstoffdioxid füllen und den Hahn schließen.</li>
-</ol>
-<p class="mut">Von jedem Gas braucht ihr etwa die Hälfte. Den Rest hebt ihr für die Knallgasprobe auf. Beim Herausdrücken die Spritze immer mit der Spitze nach oben halten – nur Gas, keine Flüssigkeit!</p>
-
-<h3>Durchführung: Kalkwasserprobe</h3>
+<h2>Versuch 2: Nachweis von Kohlenstoffdioxid (Kalkwasserprobe)</h2>
+<p>Ihr testet Luft und Kohlenstoffdioxid mit der Kalkwasserprobe.</p>
+<div class="info"><p><b>Info:</b> Kalkwasser ist eine Lösung von Calciumhydroxid. Sie enthält Calcium-Ionen (Ca<sup>2+</sup>) und Hydroxid-Ionen (OH<sup>−</sup>). Kohlenstoffdioxid reagiert damit zu schwer löslichem Calciumcarbonat (CaCO<sub>3</sub>, Kalk) und Wasser. Das Kalkwasser wird dadurch weiß trüb.</p></div>
+<h3>Durchführung</h3>
 <ol>
 <li>Zwei Reagenzgläser vorne etwa 3 cm hoch mit Kalkwasser füllen.</li>
-<li>Schlauch an Spritze 1 anschließen, Schlauchende in das erste Reagenzglas tauchen und etwa die Hälfte des Wasserstoffs langsam einpressen.</li>
-<li>Dasselbe mit Spritze 2 und etwa der Hälfte des Kohlenstoffdioxids im zweiten Reagenzglas.</li>
+<li>Spritze 2 vorne über den Dreiwegehahn mit 20 mL Kohlenstoffdioxid füllen und den Hahn schließen.</li>
+<li>Spritze 1 mit 20 mL Luft füllen, Schlauch anschließen, Schlauchende in das erste Reagenzglas tauchen und die Luft langsam einpressen.</li>
+<li>Schlauch an Spritze 2 anschließen, Schlauchende in das zweite Reagenzglas tauchen und etwa die Hälfte des Kohlenstoffdioxids langsam einpressen. Den Rest für die Knallgasprobe aufheben.</li>
 </ol>
 <h3>Beobachtung</h3>
 <table class="stack"><thead><tr><th>Gas</th><th>Beobachtung bei der Kalkwasserprobe</th></tr></thead><tbody id="b3"></tbody></table>
 
 <h3>Auswertung</h3>
-<p>2a) Vervollständigen Sie die Reaktionsgleichung für die Trübung des Kalkwassers und benennen Sie alle beteiligten Teilchen.</p>
-<p style="font-size:18px">CO<sub>2</sub> + ______ + ______ → ______ + ______</p>
-<details><summary>Tipp</summary><p>Lest im Info-Kasten nach, welche Ionen Kalkwasser enthält und welche Stoffe entstehen.</p></details>
-<textarea data-k="2a"></textarea>
+<p>2a) Vervollständigen Sie die Reaktionsgleichung: Ziehen Sie die richtigen Teilchen in die Lücken. Nicht alle Teilchen werden gebraucht.</p>
+<p class="mut">Alternativ: Teilchen antippen, dann Lücke antippen. Eine belegte Lücke antippen, um sie wieder zu leeren.</p>
+<style>
+#eq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:19px;margin:12px 0}
+.slot{min-width:84px;min-height:44px;border:1.5px dashed var(--mut);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;cursor:pointer;background:var(--fld)}
+.slot.voll{border-style:solid;border-color:var(--ink)}
+.slot.ok{border:2.5px solid #1e7d32}.slot.falsch{border:2.5px solid #c62828}
+#pool{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tile{min-height:44px;min-width:60px;padding:0 12px;border:1.5px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);font-size:18px;font-family:inherit;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.tile.sel{outline:3px solid var(--acc);outline-offset:2px}
+.ghost{position:fixed;pointer-events:none;z-index:9;opacity:.85;transform:translate(-50%,-50%)}
+#eqmsg{min-height:24px;font-weight:600}
+</style>
+<div id="eq">CO<sub>2</sub> + <span class="slot" data-s="0"></span> + <span class="slot" data-s="1"></span> → <span class="slot" data-s="2"></span> + <span class="slot" data-s="3"></span></div>
+<div id="pool"></div>
+<p><button id="eqcheck" type="button" style="font-size:16px;font-family:inherit;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:4px;background:var(--fld);color:var(--ink);cursor:pointer">Prüfen</button></p>
+<p id="eqmsg" aria-live="polite"></p>
 
 <h2>Wiederholung aus der EF: Knallgasprobe</h2>
-<div class="info"><p><b>Info:</b> Ein Gemisch aus Wasserstoff und Luft heißt Knallgas. An einer Flamme verbrennt es mit einem Knall oder Pfeifen. Dabei reagiert Wasserstoff mit dem Sauerstoff der Luft zu Wasser:</p>
+<div class="info"><p><b>Info:</b> Magnesium reagiert mit den Oxonium-Ionen der Salzsäure zu Magnesium-Ionen, Wasserstoff (H<sub>2</sub>) und Wasser. Ein Gemisch aus Wasserstoff und Luft heißt Knallgas. An einer Flamme verbrennt es mit einem Knall oder Pfeifen. Dabei reagiert Wasserstoff mit dem Sauerstoff der Luft zu Wasser:</p>
 <p style="font-size:18px">2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O</p></div>
 <ol>
+<li><b>Wasserstoff herstellen:</b> Bei Spritze 1 den Kolben herausziehen, ca. 2 cm Magnesiumband hineingeben, Kolben wieder einsetzen und die Luft vollständig herausdrücken. Dreiwegehahn anschließen, ca. 3 mL Salzsäure aufziehen und den Hahn schließen. Spritze mit der Spitze nach oben halten und warten, bis keine Gasbläschen mehr entstehen.</li>
 <li>Teelicht anzünden.</li>
-<li>Wasserstoff: Ein Reagenzglas mit der Öffnung nach unten halten, Schlauchende hineinführen und den restlichen Wasserstoff aus Spritze 1 hineindrücken. Das Reagenzglas mit der Öffnung nach unten sofort an die Flamme halten.</li>
+<li>Wasserstoff: Ein Reagenzglas mit der Öffnung nach unten halten, Schlauchende hineinführen und das Gas aus Spritze 1 hineindrücken – nur Gas, keine Flüssigkeit! Das Reagenzglas mit der Öffnung nach unten sofort an die Flamme halten.</li>
 <li>Kohlenstoffdioxid: Ein Reagenzglas mit der Öffnung nach oben halten und das restliche Gas aus Spritze 2 hineindrücken. Das Reagenzglas schräg an die Flamme halten.</li>
 </ol>
 <table class="stack"><thead><tr><th>Gas</th><th>Beobachtung bei der Knallgasprobe</th></tr></thead><tbody id="b2"></tbody></table>
@@ -135,7 +139,7 @@ ol,ul{padding-left:22px;margin:6px 0}li{margin:3px 0}
 </main>
 <script>
 {
-const KEY='nachweise-v5';
+const KEY='nachweise-v6';
 let st={};
 try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
@@ -144,20 +148,57 @@ const strip=s=>String(s).replace(/<[^>]+>/g,'').replace(/"/g,'');
 const rows=(id,labels,pre)=>{document.getElementById(id).innerHTML=labels.map((l,i)=>`<tr><td style="width:38%">${l}</td><td><input type="text" data-k="${pre}${i}" aria-label="${strip(l)}"></td></tr>`).join('')};
 rows('b1',['Salzsäure','Essig'],'b1_');
 rows('b2',['Wasserstoff','Kohlenstoffdioxid'],'b2_');
-rows('b3',['Wasserstoff','Kohlenstoffdioxid'],'b3_');
+rows('b3',['Luft','Kohlenstoffdioxid'],'b3_');
 document.getElementById('ab').innerHTML=['Chlorid-Ionen (Cl<sup>−</sup>)','Wasserstoff (H<sub>2</sub>)','Kohlenstoffdioxid (CO<sub>2</sub>)'].map((t,i)=>`<tr><td>${t}</td>${[1,2].map(j=>`<td><input type="text" data-k="ab_${i}_${j}" aria-label="Zeile ${i+1}, Spalte ${j+1}"></td>`).join('')}</tr>`).join('');
 
 const fields=()=>document.querySelectorAll('[data-k]');
 fields().forEach(el=>{
   const k=el.dataset.k;
+  if(el.type==='checkbox'){el.checked=!!st[k];el.addEventListener('change',()=>{st[k]=el.checked;save()});return}
   if(st[k]!=null)el.value=st[k];
   el.addEventListener('input',()=>{st[k]=el.value;save()});
 });
 
+
+const T=[['ca','Ca<sup>2+</sup>'],['oh2','2 OH<sup>−</sup>'],['caco3','CaCO<sub>3</sub>'],['h2o','H<sub>2</sub>O'],['h2','H<sub>2</sub>'],['caoh2','Ca(OH)<sub>2</sub>'],['co3','CO<sub>3</sub><sup>2−</sup>'],['h3o','H<sub>3</sub>O<sup>+</sup>'],['o2','O<sub>2</sub>'],['h2o2','2 H<sub>2</sub>O']];
+const lab=Object.fromEntries(T);
+const pool=document.getElementById('pool');
+pool.innerHTML=T.map(([id,l])=>`<button type="button" class="tile" data-t="${id}">${l}</button>`).join('');
+const slots=[...document.querySelectorAll('.slot')];
+let eq=Array.isArray(st.eq)?st.eq:[null,null,null,null];
+const msg=document.getElementById('eqmsg');
+const draw=()=>{slots.forEach((sl,i)=>{sl.innerHTML=eq[i]?lab[eq[i]]:'';sl.classList.toggle('voll',!!eq[i]);sl.classList.remove('ok','falsch')});st.eq=eq;save()};
+const put=(i,t)=>{eq[i]=t;msg.textContent='';draw()};
+let sel=null;
+const clearSel=()=>{if(sel)sel.classList.remove('sel');sel=null};
+pool.addEventListener('pointerdown',e=>{
+  const t=e.target.closest('.tile');if(!t)return;
+  e.preventDefault();
+  const x0=e.clientX,y0=e.clientY;let g=null;
+  const mv=ev=>{
+    if(!g&&Math.hypot(ev.clientX-x0,ev.clientY-y0)>6){g=t.cloneNode(true);g.classList.add('ghost');document.body.appendChild(g)}
+    if(g){g.style.left=ev.clientX+'px';g.style.top=ev.clientY+'px'}
+  };
+  const up=ev=>{
+    removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);
+    if(g){g.remove();const el=document.elementFromPoint(ev.clientX,ev.clientY);const sl=el&&el.closest('.slot');if(sl)put(+sl.dataset.s,t.dataset.t);clearSel()}
+    else{const was=sel===t;clearSel();if(!was){sel=t;t.classList.add('sel')}}
+  };
+  addEventListener('pointermove',mv);addEventListener('pointerup',up);addEventListener('pointercancel',up);
+});
+slots.forEach((sl,i)=>sl.addEventListener('click',()=>{if(sel){put(i,sel.dataset.t);clearSel()}else if(eq[i]){put(i,null)}}));
+document.getElementById('eqcheck').addEventListener('click',()=>{
+  const L=new Set([eq[0],eq[1]]),R=new Set([eq[2],eq[3]]);
+  const okL=t=>t==='ca'||t==='oh2',okR=t=>t==='caco3'||t==='h2o';
+  let n=0;
+  slots.forEach((sl,i)=>{const t=eq[i];const ok=t&&(i<2?okL(t):okR(t))&&!(i<2?eq[1-i]===t:eq[5-i]===t);sl.classList.remove('ok','falsch');if(t)sl.classList.add(ok?'ok':'falsch');if(ok)n++});
+  msg.textContent=n===4?'Richtig! CO₂ + Ca²⁺ + 2 OH⁻ → CaCO₃ + H₂O':(eq.includes(null)?'Noch nicht alle Lücken belegt. ':'')+`${n} von 4 Lücken richtig.`;
+});
+draw();
 const del=document.getElementById('del');let armed=false;
 del.addEventListener('click',()=>{
   if(!armed){armed=true;del.textContent='Wirklich alles löschen? Nochmal tippen';setTimeout(()=>{armed=false;del.textContent='Alle Eingaben auf diesem Gerät löschen'},4000);return}
-  st={};save();fields().forEach(el=>{el.value=''});
+  st={};eq=[null,null,null,null];draw();msg.textContent='';save();fields().forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});
   armed=false;del.textContent='Alle Eingaben auf diesem Gerät löschen';
 });
 }
